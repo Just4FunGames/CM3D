@@ -67,12 +67,18 @@
 
         <section id="objeto">
           <h2>Porquê este objeto?</h2>
-          <p class="lead">
-            [Razões da escolha: complexidade, geometrias, competências do grupo.]
-          </p>
-          <div class="grid g2">
-            <div class="ph" role="img" aria-label="Espaço reservado: Objeto original">Objeto original</div>
-            <figure class="shot"><img src="Imagens/fase-3/montagem-isometrica.jpg" alt="Modelo CAD do torno de bancada" loading="lazy"><figcaption>Objeto modelado</figcaption></figure>
+          <div class="split">
+            <div class="compare" data-compare>
+              <img src="Imagens/fase-3/objeto-original.jpg" alt="Fotografia do torno de bancada real">
+              <div class="cmp-b"><img src="Imagens/fase-3/montagem-isometrica.jpg" alt="Modelo CAD do torno de bancada"></div>
+              <span class="cmp-label l">Real</span>
+              <span class="cmp-label r">CAD</span>
+              <i class="cmp-handle"></i>
+              <input type="range" min="0" max="100" value="50" aria-label="Arrastar para comparar o objeto real com o modelo CAD">
+            </div>
+            <div class="split-text">
+              <p>[Razões da escolha: complexidade, geometrias, competências do grupo.]</p>
+            </div>
           </div>
         </section>
 

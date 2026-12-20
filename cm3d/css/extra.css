@@ -114,3 +114,17 @@
 
 .callout.wide { max-width: none; }
 .tools { margin-top: 32px; }
+
+/* Renders do Blender (16:9): enchem a caixa sem barras brancas */
+.card .cover[src*="/fase-3/render-"] {
+  object-fit: cover;
+  object-position: 65% 50%;
+}
+
+.shot img[src*="/fase-3/render-"],
+.shot video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
