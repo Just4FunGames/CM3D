@@ -4,25 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Fase 3 | CM3D 25/26</title>
-    <meta
-      name="description"
-      content="Conceção e Modelação 3D · projeto de grupo 2025/26"
-    />
+    <meta name="description" content="Conceção e Modelação 3D · projeto de grupo 2025/26" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/extra.css" />
   </head>
   <body>
     <a class="skip" href="#main">Saltar para o conteúdo</a>
     <header class="top">
       <div class="wrap bar">
-        <a class="brand" href="index.html"><i>CM3D</i>Grupo 4</a
-        ><button class="burger" aria-expanded="false" aria-label="Abrir menu">
-          Menu
-        </button>
+        <a class="brand" href="index.html"><i>CM3D</i>Grupo 4</a>
+        <button class="burger" aria-expanded="false" aria-label="Abrir menu">Menu</button>
         <nav aria-label="Principal">
           <ul>
             <li><a href="index.html">Início</a></li>
@@ -40,46 +33,49 @@
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Mudar para tema escuro">Tema escuro</button>
       </div>
     </header>
+
     <main id="main">
       <div class="wrap">
+
         <div class="phead">
           <span class="tag">Fase 3</span>
-          <h1>[Objeto da fase 3]</h1>
-          <p>[Resumo do que foi feito nesta fase.]</p>
+          <h1>Torno de bancada</h1>
+          <p>
+            Nesta fase modelámos um torno de bancada, composto por corpo, mordente móvel, fuso, manípulo e vários
+            elementos de fixação. Modelámos cada peça em SolidWorks e juntámo-las numa montagem final.
+            [Completar com o resumo do que foi feito nesta fase.]
+          </p>
+          <div class="stats">
+            <div class="stat"><b>19</b><span>vistas de modelação</span></div>
+            <div class="stat"><b>4</b><span>grupos de peças</span></div>
+            <div class="stat"><b>4</b><span>vistas da montagem final</span></div>
+          </div>
         </div>
+
         <div class="phase-nav" aria-label="Nesta página">
-          <a href="#objeto" class="on">Porquê este objeto?</a
-          ><a href="#processo">Processo</a
-          ><a href="#estrategia">Estratégia por membro</a
-          ><a href="#resultados">Resultados</a
-          ><a href="#desenhos">Desenhos técnicos</a
-          ><a href="#renders">Renders</a
-          ><a href="#desafios">Principais desafios</a
-          ><a href="#conclusoes">Conclusões</a>
+          <a class="on" href="#objeto">Porquê este objeto?</a>
+          <a href="#processo">Processo</a>
+          <a href="#estrategia">Estratégia por membro</a>
+          <a href="#resultados">Resultados</a>
+          <a href="#montagemfinal">Montagem Final</a>
+          <a href="#desenhos">Desenhos técnicos</a>
+          <a href="#renders">Renders</a>
+          <a href="#videos">Vídeos</a>
+          <a href="#desafios">Principais desafios</a>
+          <a href="#conclusoes">Conclusões</a>
         </div>
+
         <section id="objeto">
           <h2>Porquê este objeto?</h2>
           <p class="lead">
-            [Razões da escolha: complexidade, geometrias, competências do
-            grupo.]
+            [Razões da escolha: complexidade, geometrias, competências do grupo.]
           </p>
           <div class="grid g2">
-            <div
-              class="ph"
-              role="img"
-              aria-label="Espaço reservado: Objeto original"
-            >
-              Objeto original
-            </div>
-            <div
-              class="ph"
-              role="img"
-              aria-label="Espaço reservado: Objeto modelado"
-            >
-              Objeto modelado
-            </div>
+            <div class="ph" role="img" aria-label="Espaço reservado: Objeto original">Objeto original</div>
+            <figure class="shot"><img src="Imagens/fase-3/montagem-isometrica.jpg" alt="Modelo CAD do torno de bancada" loading="lazy"><figcaption>Objeto modelado</figcaption></figure>
           </div>
         </section>
+
         <section id="processo">
           <h2>Processo</h2>
           <ol class="steps">
@@ -89,129 +85,131 @@
             <li><strong>[Passo 4]</strong> — [Descrição do passo.]</li>
           </ol>
         </section>
+
         <section id="estrategia">
           <h2>Estratégia por membro</h2>
           <div class="tabs" role="tablist" aria-label="Membros">
-            <button
-              role="tab"
-              id="t31"
-              aria-selected="true"
-              aria-controls="p31"
-              tabindex="0"
-            >
-              [Membro 1]</button
-            ><button
-              role="tab"
-              id="t32"
-              aria-selected="false"
-              aria-controls="p32"
-              tabindex="-1"
-            >
-              [Membro 2]</button
+            <button role="tab" id="t31" aria-selected="true" aria-controls="p31" tabindex="0">[Membro 1]</button>
+            <button role="tab" id="t32" aria-selected="false" aria-controls="p32" tabindex="-1">[Membro 2]</button>
           </div>
           <div class="panel" role="tabpanel" id="p31" aria-labelledby="t31">
             <h3>Estratégia de modelação</h3>
-            <p>
-              [Peças modeladas, ferramentas usadas (sólidos, superfícies, loft,
-              mirror…), dificuldades e soluções.]
-            </p>
+            <p>[Peças modeladas, ferramentas usadas (sólidos, superfícies, loft, mirror…), dificuldades e soluções.]</p>
           </div>
-          <div
-            class="panel"
-            role="tabpanel"
-            id="p32"
-            aria-labelledby="t32"
-            hidden
-          >
+          <div class="panel" role="tabpanel" id="p32" aria-labelledby="t32" hidden>
             <h3>Estratégia de modelação</h3>
-            <p>
-              [Peças modeladas, ferramentas usadas (sólidos, superfícies, loft,
-              mirror…), dificuldades e soluções.]
-            </p>
+            <p>[Peças modeladas, ferramentas usadas (sólidos, superfícies, loft, mirror…), dificuldades e soluções.]</p>
           </div>
         </section>
+
         <section id="resultados">
           <h2>Resultados</h2>
+          <p class="lead">Componentes e vistas modelados nesta fase.</p>
+          <div class="chips" role="group" aria-label="Filtrar componentes">
+            <button class="chip on" data-f="all" aria-pressed="true">Todos</button>
+            <button class="chip" data-f="corpo" aria-pressed="false">Corpo</button>
+            <button class="chip" data-f="mordente" aria-pressed="false">Mordente móvel</button>
+            <button class="chip" data-f="fuso" aria-pressed="false">Fuso e manípulo</button>
+            <button class="chip" data-f="fixacao" aria-pressed="false">Fixações e placas</button>
+          </div>
           <div class="grid g3">
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 1">
-              Imagem 1
-            </div>
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 2">
-              Imagem 2
-            </div>
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 3">
-              Imagem 3
-            </div>
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 4">
-              Imagem 4
-            </div>
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 5">
-              Imagem 5
-            </div>
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 6">
-              Imagem 6
-            </div>
+          <figure class="shot" data-g="corpo"><img src="Imagens/fase-3/corpo-vista-cima.jpg" alt="Corpo · vista de cima" loading="lazy"><figcaption>Corpo · vista de cima</figcaption></figure>
+          <figure class="shot" data-g="corpo"><img src="Imagens/fase-3/corpo-isometrica.jpg" alt="Corpo · vista isométrica" loading="lazy"><figcaption>Corpo · vista isométrica</figcaption></figure>
+          <figure class="shot" data-g="corpo"><img src="Imagens/fase-3/corpo-frontal.jpg" alt="Corpo · vista frontal" loading="lazy"><figcaption>Corpo · vista frontal</figcaption></figure>
+          <figure class="shot" data-g="mordente"><img src="Imagens/fase-3/mordente-movel-frontal.jpg" alt="Mordente móvel · vista frontal" loading="lazy"><figcaption>Mordente móvel · vista frontal</figcaption></figure>
+          <figure class="shot" data-g="mordente"><img src="Imagens/fase-3/mordente-movel-isometrica-01.jpg" alt="Mordente móvel · vista isométrica 1" loading="lazy"><figcaption>Mordente móvel · vista isométrica 1</figcaption></figure>
+          <figure class="shot" data-g="mordente"><img src="Imagens/fase-3/mordente-movel-isometrica-02.jpg" alt="Mordente móvel · vista isométrica 2" loading="lazy"><figcaption>Mordente móvel · vista isométrica 2</figcaption></figure>
+          <figure class="shot" data-g="fuso"><img src="Imagens/fase-3/fuso-lateral.jpg" alt="Fuso · vista lateral" loading="lazy"><figcaption>Fuso · vista lateral</figcaption></figure>
+          <figure class="shot" data-g="fuso"><img src="Imagens/fase-3/fuso-isometrica.jpg" alt="Fuso · vista isométrica" loading="lazy"><figcaption>Fuso · vista isométrica</figcaption></figure>
+          <figure class="shot" data-g="fuso"><img src="Imagens/fase-3/manipulo-isometrica.jpg" alt="Manípulo · vista isométrica" loading="lazy"><figcaption>Manípulo · vista isométrica</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/parafuso-vista-cima.jpg" alt="Parafuso · vista de cima" loading="lazy"><figcaption>Parafuso · vista de cima</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/parafuso-isometrica.jpg" alt="Parafuso · vista isométrica" loading="lazy"><figcaption>Parafuso · vista isométrica</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/porca-hexagonal-01.jpg" alt="Porca hexagonal · vista 1" loading="lazy"><figcaption>Porca hexagonal · vista 1</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/porca-hexagonal-02.jpg" alt="Porca hexagonal · vista 2" loading="lazy"><figcaption>Porca hexagonal · vista 2</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/anilha-isometrica.jpg" alt="Anilha · vista isométrica" loading="lazy"><figcaption>Anilha · vista isométrica</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/casquilho-isometrica.jpg" alt="Casquilho · vista isométrica" loading="lazy"><figcaption>Casquilho · vista isométrica</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/placa-comprida-frontal.jpg" alt="Placa comprida · vista frontal" loading="lazy"><figcaption>Placa comprida · vista frontal</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/placa-comprida-isometrica.jpg" alt="Placa comprida · vista isométrica" loading="lazy"><figcaption>Placa comprida · vista isométrica</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/placa-quadrada-frontal.jpg" alt="Placa quadrada · vista frontal" loading="lazy"><figcaption>Placa quadrada · vista frontal</figcaption></figure>
+          <figure class="shot" data-g="fixacao"><img src="Imagens/fase-3/placa-quadrada-isometrica.jpg" alt="Placa quadrada · vista isométrica" loading="lazy"><figcaption>Placa quadrada · vista isométrica</figcaption></figure>
           </div>
         </section>
+
+        <section id="montagemfinal">
+          <h2>Montagem Final</h2>
+          <div class="grid g2" style="max-width:740px">
+          <figure class="shot"><img src="Imagens/fase-3/montagem-isometrica.jpg" alt="Montagem · vista isométrica" loading="lazy"><figcaption>Montagem · vista isométrica</figcaption></figure>
+          <figure class="shot"><img src="Imagens/fase-3/montagem-cima.jpg" alt="Montagem · vista de cima" loading="lazy"><figcaption>Montagem · vista de cima</figcaption></figure>
+          <figure class="shot"><img src="Imagens/fase-3/montagem-lateral.jpg" alt="Montagem · vista lateral" loading="lazy"><figcaption>Montagem · vista lateral</figcaption></figure>
+          <figure class="shot"><img src="Imagens/fase-3/montagem-frontal.jpg" alt="Montagem · vista frontal" loading="lazy"><figcaption>Montagem · vista frontal</figcaption></figure>
+          </div>
+        </section>
+
         <section id="desenhos">
           <h2>Desenhos técnicos</h2>
           <div class="grid g2">
-            <div
-              class="ph"
-              role="img"
-              aria-label="Espaço reservado: Desenho técnico 1"
-            >
-              Desenho técnico 1
-            </div>
-            <div
-              class="ph"
-              role="img"
-              aria-label="Espaço reservado: Desenho técnico 2"
-            >
-              Desenho técnico 2
-            </div>
+            <div class="ph" role="img" aria-label="Espaço reservado: Desenho técnico 1">Desenho técnico 1</div>
+            <div class="ph" role="img" aria-label="Espaço reservado: Desenho técnico 2">Desenho técnico 2</div>
           </div>
         </section>
+
         <section id="renders">
           <h2>Renders</h2>
           <div class="grid g3">
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 1">
-              Imagem 1
-            </div>
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 2">
-              Imagem 2
-            </div>
-            <div class="ph" role="img" aria-label="Espaço reservado: Imagem 3">
-              Imagem 3
-            </div>
+            <figure class="shot"><img src="Imagens/fase-3/render-montagem.jpg" alt="Render · montagem" loading="lazy"><figcaption>Render · montagem</figcaption></figure>
+            <figure class="shot"><img src="Imagens/fase-3/render-explodido-01.jpg" alt="Render · vista explodida 1" loading="lazy"><figcaption>Render · vista explodida 1</figcaption></figure>
+            <figure class="shot"><img src="Imagens/fase-3/render-explodido-02.jpg" alt="Render · vista explodida 2" loading="lazy"><figcaption>Render · vista explodida 2</figcaption></figure>
+            <figure class="shot"><img src="Imagens/fase-3/render-explodido-03.jpg" alt="Render · vista explodida 3" loading="lazy"><figcaption>Render · vista explodida 3</figcaption></figure>
+            <figure class="shot"><img src="Imagens/fase-3/render-explodido-04.jpg" alt="Render · vista explodida 4" loading="lazy"><figcaption>Render · vista explodida 4</figcaption></figure>
           </div>
         </section>
+
+        <section id="videos">
+          <h2>Vídeos</h2>
+          <div class="grid g2">
+            <figure class="shot">
+              <video controls preload="metadata" playsinline poster="Imagens/fase-3/poster-animacao-blender.jpg" style="width:100%;display:block">
+                <source src="Videos/fase-3/animacao-blender.mp4" type="video/mp4">
+                O seu navegador não suporta vídeo.
+              </video>
+              <figcaption>Animação · Blender</figcaption>
+            </figure>
+            <figure class="shot">
+              <video controls preload="metadata" playsinline poster="Imagens/fase-3/poster-video-visualize.jpg" style="width:100%;display:block">
+                <source src="Videos/fase-3/video-visualize.mp4" type="video/mp4">
+                O seu navegador não suporta vídeo.
+              </video>
+              <figcaption>Vídeo · Visualize</figcaption>
+            </figure>
+          </div>
+        </section>
+
         <section id="desafios">
           <h2>Principais desafios</h2>
-          <p class="lead">
-            [Dificuldades encontradas e como foram resolvidas.]
-          </p>
+          <p class="lead">[Dificuldades encontradas e como foram resolvidas.]</p>
         </section>
+
         <section id="conclusoes">
           <h2>Conclusões</h2>
-          <p class="lead">
-            [O que o grupo aprendeu e o que faria de forma diferente.]
-          </p>
+          <p class="lead">[O que o grupo aprendeu e o que faria de forma diferente.]</p>
         </section>
+
         <div class="pager">
-          <a class="btn alt" href="fase-2.html">‹ Fase 2</a
-          ><a class="btn" href="equipa.html">Equipa ›</a>
+          <a class="btn alt" href="fase-2.html">‹ Fase 2</a>
+          <a class="btn" href="equipa.html">Equipa ›</a>
         </div>
+
       </div>
     </main>
+
     <footer>
       <div class="wrap">
-        <p>
-          <strong>Conceção e Modelação 3D</strong> · 2026/27
-        </p>
+        <p><strong>Conceção e Modelação 3D</strong> · 2026/27</p>
         <p class="ai-credit">O design desta página contou com o apoio de inteligência artificial.</p>
       </div>
     </footer>
+
     <script src="js/main.js"></script>
+    <script src="js/extra.js"></script>
   </body>
 </html>
