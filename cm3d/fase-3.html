@@ -42,8 +42,8 @@
           <h1>Torno de bancada</h1>
           <p>
             Nesta fase modelámos um torno de bancada, composto por corpo, mordente móvel, fuso, manípulo e vários
-            elementos de fixação. Modelámos cada peça em SolidWorks e juntámo-las numa montagem final.
-            [Completar com o resumo do que foi feito nesta fase.]
+            elementos de fixação. Cada peça foi modelada em SolidWorks e depois reunida numa montagem final, que
+            explorámos através de vistas explodidas, renders em Blender e animações em Blender e Visualize.
           </p>
           <div class="stats">
             <div class="stat"><b>19</b><span>vistas de modelação</span></div>
@@ -55,10 +55,9 @@
         <div class="phase-nav" aria-label="Nesta página">
           <a class="on" href="#objeto">Porquê este objeto?</a>
           <a href="#processo">Processo</a>
-          <a href="#estrategia">Estratégia por membro</a>
+          <a href="#estrategia">Estratégia</a>
           <a href="#resultados">Resultados</a>
           <a href="#montagemfinal">Montagem Final</a>
-          <a href="#desenhos">Desenhos técnicos</a>
           <a href="#renders">Renders</a>
           <a href="#videos">Vídeos</a>
           <a href="#desafios">Principais desafios</a>
@@ -77,34 +76,52 @@
               <input type="range" min="0" max="100" value="50" aria-label="Arrastar para comparar o objeto real com o modelo CAD">
             </div>
             <div class="split-text">
-              <p>[Razões da escolha: complexidade, geometrias, competências do grupo.]</p>
+              <p>Escolhemos o torno de bancada por ser um objeto mecânico funcional, em que cada peça tem um papel claro
+                e precisa de encaixar nas restantes. Reúne geometrias bastante diferentes: um corpo robusto com guia e
+                base em cauda de andorinha, um mordente com rasgos e furo roscado, um fuso comprido e várias peças
+                pequenas de fixação.</p>
+              <p>É também um objeto que obriga a pensar na montagem e no movimento: o fuso tem de rodar e o mordente tem
+                de deslizar ao longo do corpo. Pareceu-nos, por isso, um bom passo depois das fases anteriores, com mais
+                peças e mais restrições a respeitar.</p>
             </div>
           </div>
         </section>
 
         <section id="processo">
           <h2>Processo</h2>
-          <ol class="steps">
-            <li><strong>[Passo 1]</strong> — [Descrição do passo.]</li>
-            <li><strong>[Passo 2]</strong> — [Descrição do passo.]</li>
-            <li><strong>[Passo 3]</strong> — [Descrição do passo.]</li>
-            <li><strong>[Passo 4]</strong> — [Descrição do passo.]</li>
+          <ol class="steps flow">
+            <li><strong>Análise do objeto</strong>
+              <p>Estudámos o torno real, identificámos as peças e a função de cada uma e definimos as dimensões
+                principais e a ordem de modelação.</p>
+            </li>
+            <li><strong>Modelação das peças</strong>
+              <p>Modelámos cada peça em SolidWorks, num ficheiro próprio. Começámos pelo corpo e pelo mordente,
+                seguimos para o fuso e o manípulo e terminámos nos elementos de fixação.</p>
+            </li>
+            <li><strong>Montagem</strong>
+              <p>Juntámos as peças numa montagem com relações de posição, como coincidências e concentricidades,
+                garantindo que o conjunto se mantinha coerente e que o fuso e o mordente se podiam mover.</p>
+            </li>
+            <li><strong>Renders e animações</strong>
+              <p>Levámos o modelo para o Blender e para o Visualize, onde definimos materiais metálicos, iluminação e
+                câmaras, e produzimos os renders, as vistas explodidas e os dois vídeos.</p>
+            </li>
           </ol>
         </section>
 
         <section id="estrategia">
-          <h2>Estratégia por membro</h2>
-          <div class="tabs" role="tablist" aria-label="Membros">
-            <button role="tab" id="t31" aria-selected="true" aria-controls="p31" tabindex="0">[Membro 1]</button>
-            <button role="tab" id="t32" aria-selected="false" aria-controls="p32" tabindex="-1">[Membro 2]</button>
-          </div>
-          <div class="panel" role="tabpanel" id="p31" aria-labelledby="t31">
-            <h3>Estratégia de modelação</h3>
-            <p>[Peças modeladas, ferramentas usadas (sólidos, superfícies, loft, mirror…), dificuldades e soluções.]</p>
-          </div>
-          <div class="panel" role="tabpanel" id="p32" aria-labelledby="t32" hidden>
-            <h3>Estratégia de modelação</h3>
-            <p>[Peças modeladas, ferramentas usadas (sólidos, superfícies, loft, mirror…), dificuldades e soluções.]</p>
+          <h2>Estratégia de modelação</h2>
+          <div class="callout wide">
+            <p>A nossa estratégia foi modelar sempre a pensar na montagem. Começámos pelas peças maiores, o corpo e o
+              mordente móvel, porque são elas que definem as medidas a que as restantes têm de obedecer.</p>
+            <p>No corpo e no mordente partimos de esboços dos perfis principais, aos quais demos volume com extrusões.
+              Depois retirámos material com cortes para criar a guia, os rasgos e os furos, incluindo o furo roscado
+              onde trabalha o fuso.</p>
+            <p>No fuso, no manípulo e nas peças redondas de fixação aproveitámos a simetria em torno de um eixo, o que
+              facilita acertar os diâmetros entre peças. As placas e os restantes elementos de fixação foram modelados
+              no fim, já com os furos e as posições das peças principais definidos.</p>
+            <p>Os pormenores, como os chanfros, ficaram para o final de cada peça. Nos parafusos foram o que mais
+              trabalho deu, porque tinham de corresponder aos do objeto real e exigiram pesquisa e apoio de IA.</p>
           </div>
         </section>
 
@@ -184,12 +201,35 @@
 
         <section id="desafios">
           <h2>Principais desafios</h2>
-          <p class="lead">[Dificuldades encontradas e como foram resolvidas.]</p>
+          <div class="challenges">
+            <article class="challenge">
+              <p><strong>Parafusos e chanfros.</strong> A parte mais difícil foi fazer os chanfros nos parafusos.
+                Queríamos que fossem iguais aos do nosso torno e não parafusos genéricos, por isso tivemos de pesquisar
+                e de recorrer à ajuda de IA para perceber como os modelar.</p>
+            </article>
+            <article class="challenge">
+              <p><strong>Relações de posição na montagem.</strong> O fuso, o corpo e o mordente têm de ficar bem
+                alinhados, e uma pequena diferença de diâmetros ou de eixos era suficiente para impedir o encaixe.
+                Tivemos de rever cotas nas peças e refazer relações.</p>
+            </article>
+            <article class="challenge">
+              <p><strong>Passagem entre programas.</strong> Levar o modelo do SolidWorks para o Blender e o Visualize
+                obrigou a ajustar a escala, a orientação e os materiais, para o conjunto parecer de metal e não de
+                plástico.</p>
+            </article>
+          </div>
         </section>
 
         <section id="conclusoes">
           <h2>Conclusões</h2>
-          <p class="lead">[O que o grupo aprendeu e o que faria de forma diferente.]</p>
+          <div class="callout wide">
+            <p>Este projeto mostrou-nos como é importante modelar a pensar na montagem: cotas e referências bem
+              definidas nas peças poupam muito tempo no final. Percebemos também que até peças pequenas, como os
+              parafusos, podem exigir bastante pesquisa. Por fim, aprendemos a levar um modelo CAD até ao render e à
+              animação, usando dois programas com abordagens diferentes.</p>
+            <p>Se voltássemos a fazer este trabalho, definiríamos logo de início as medidas críticas entre as peças que
+              encaixam e planearíamos mais cedo os materiais e as câmaras.</p>
+          </div>
         </section>
 
         <div class="pager">
